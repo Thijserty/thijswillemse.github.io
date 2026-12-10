@@ -1,0 +1,18 @@
+body{
+background-color: black;
+color: #fff
+}
+
+a{
+color: pink;
+
+}
+ul{
+list-style: none;
+
+}
+li{
+display: inline-block;
+margin: 0 8px;
+font-size: 24px;
+}
